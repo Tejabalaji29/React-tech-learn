@@ -1,0 +1,110 @@
+:root {
+  --text: #5f6472;
+  --text-h: #111827;
+  --bg: #ffffff;
+  --surface: #f7f8fb;
+  --border: #e4e7ee;
+  --accent: #6d5dfc;
+  --accent-bg: rgba(109, 93, 252, 0.1);
+  --accent-border: rgba(109, 93, 252, 0.35);
+  --social-bg: rgba(247, 248, 251, 0.8);
+  --shadow:
+    rgba(17, 24, 39, 0.08) 0 18px 45px,
+    rgba(17, 24, 39, 0.06) 0 4px 12px;
+
+  --sans: Inter, ui-sans-serif, system-ui, 'Segoe UI', Roboto, sans-serif;
+  --heading: Inter, ui-sans-serif, system-ui, 'Segoe UI', Roboto, sans-serif;
+  --mono: ui-monospace, Consolas, monospace;
+
+  color: var(--text);
+  background: var(--bg);
+  color-scheme: light;
+  font: 18px/1.5 var(--sans);
+  font-synthesis: none;
+  letter-spacing: 0;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+#root {
+  width: min(100%, 1180px);
+  margin: 0 auto;
+  min-height: 100svh;
+  border-inline: 1px solid var(--border);
+}
+
+h1,
+h2 {
+  color: var(--text-h);
+  font-family: var(--heading);
+  letter-spacing: 0;
+  line-height: 1.05;
+  margin: 0;
+}
+
+h1 {
+  font-size: clamp(2.4rem, 7vw, 4.8rem);
+  font-weight: 800;
+}
+
+h2 {
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  font-weight: 750;
+}
+
+p {
+  margin: 0;
+}
+
+a {
+  text-underline-offset: 4px;
+}
+
+::selection {
+  background: var(--accent-bg);
+  color: var(--text-h);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --text: #aab0bf;
+    --text-h: #f5f7fb;
+    --bg: #101219;
+    --surface: #171a24;
+    --border: #292d3a;
+    --accent: #8fa2ff;
+    --accent-bg: rgba(143, 162, 255, 0.14);
+    --accent-border: rgba(143, 162, 255, 0.38);
+    --social-bg: rgba(23, 26, 36, 0.82);
+    --shadow:
+      rgba(0, 0, 0, 0.38) 0 18px 45px,
+      rgba(0, 0, 0, 0.24) 0 4px 12px;
+
+    color-scheme: dark;
+  }
+}
+
+@media (max-width: 720px) {
+  :root {
+    font-size: 16px;
+  }
+
+  #root {
+    border-inline: 0;
+  }
+}
